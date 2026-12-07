@@ -147,51 +147,6 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    //void WinGame()
-    //{
-    //    isGameOver = true;
-    //    if (winLoseText != null)
-    //    {
-    //        winLoseText.text = "You Win!";
-    //    }
-
-
-    //    if (dustTrail != null && dustTrail.isPlaying)
-    //    {
-    //        dustTrail.Stop();
-    //    }
-
-
-    //    if (rb != null)
-    //    {
-    //        rb.linearVelocity = Vector3.zero;
-    //        rb.angularVelocity = Vector3.zero;
-    //    }
-
-
-    //    GameObject enemy = GameObject.FindGameObjectWithTag("Enemy");
-    //    if (enemy != null)
-    //    {
-    //        UnityEngine.AI.NavMeshAgent agent = enemy.GetComponent<UnityEngine.AI.NavMeshAgent>();
-    //        if (agent != null)
-    //        {
-    //            agent.isStopped = true;
-    //            agent.velocity = Vector3.zero;
-    //        }
-    //    }
-
-
-    //    if (audioSource != null && winClip != null)
-    //    {
-    //        audioSource.PlayOneShot(winClip);
-    //    }
-
-
-    //    if (winCelebrationPrefab != null)
-    //    {
-    //        Instantiate(winCelebrationPrefab, transform.position + Vector3.up * 1.5f, Quaternion.identity);
-    //    }
-    //}
     void WinGame()
     {
         isGameOver = true;
